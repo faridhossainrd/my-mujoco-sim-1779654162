@@ -1,0 +1,26 @@
+{
+  "sessionId": "sess_pw70zf1a",
+  "fullHistory": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "\nHey! Roba Studio is ready — what are we building today?"
+    }
+  ],
+  "agentHistory": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "\nHey! Roba Studio is ready — what are we building today?"
+    }
+  ],
+  "compressionCount": 0,
+  "workspaceRoot": "/home/farid/mojoco/robacreatorhub_server2/roba/roba-laravel/repos/faridhossainrd/my-mujoco-sim-1779654162",
+  "savedAt": 1779704322298
+}
